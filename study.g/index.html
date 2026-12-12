@@ -1,11 +1,89 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sq">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudySpace | Home</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <h1>Erisi ma i miri!</h1>
-</body>hfckrhfkjc
+<div class="layout">
+  <aside class="sidebar">
+    <a class="logo" href="index.html"> StudySpace</a>
+    <nav>
+      <a class="active" href="index.html"> Home</a>
+      <a href="study-plan.html"> Study Plan</a>
+      <a href="tasks.html"> My Tasks</a>
+      <a href="index.html#pomodoro">Pomodoro Timer</a>
+      <a href="progress.html"> Progress</a>
+      <hr>
+      <a href="login.html"> Login</a>
+      <a href="register.html">Register</a>
+    </nav>
+    <div class="sidebar-bottom"><h3>Study Smart.</h3><p>Achieve More. </p></div>
+  </aside>
+
+  <main class="main-content">
+    <header class="topbar">
+      <input type="search" placeholder="Search anything..." aria-label="Search">
+      <div> &nbsp;  Student</div>
+    </header>
+
+    <section class="hero slider">
+      <article class="slide active-slide">
+        <div><h1>Welcome to StudySpace!</h1><p>Your ultimate companion for organized and productive studying.</p><a href="study-plan.html" class="btn">Start Studying →</a></div>
+        <div class="hero-image"></div>
+      </article>
+      <article class="slide">
+        <div><h1>Plan Your Success!</h1><p>Organize your weekly schedule and never miss a study session.</p><a href="study-plan.html" class="btn">Create Schedule →</a></div>
+        <div class="hero-image"></div>
+      </article>
+      <article class="slide">
+        <div><h1>Stay Focused!</h1><p>Manage your time and complete your academic goals.</p><a href="#pomodoro" class="btn">Start Focus →</a></div>
+        <div class="hero-image"></div>
+      </article>
+      <div class="slider-controls"><button type="button" onclick="changeSlide(-1)" aria-label="Previous slide">❮</button><button type="button" onclick="changeSlide(1)" aria-label="Next slide">❯</button></div>
+    </section>
+
+    <section class="dashboard-grid">
+      <article class="card timer-card" id="pomodoro">
+        <h3> Pomodoro Timer</h3>
+        <div class="timer-circle"><span id="timer">25:00</span><small>Focus Time</small></div>
+        <div class="timer-buttons"><button class="btn" type="button" onclick="startTimer()">Start</button><button class="btn secondary" type="button" onclick="resetTimer()"> Reset</button></div>
+      </article>
+      <article class="card">
+        <h3> Your Progress</h3>
+        <div class="progress-circle"><span id="progressPercent">0%</span></div>
+        <p>Tasks Completed: <strong id="completedCount">0</strong> / <strong id="totalCount">0</strong></p>
+        <p>Study sessions: <strong id="sessionCount">0</strong></p>
+        <a href="progress.html">View Details </a>
+      </article>
+      <article class="card exam-card">
+        <h3> Countdown to Exams</h3>
+        <div class="countdown-number" id="homeCountdown">—</div>
+        <h3>Days Left</h3>
+        <p>Set your exam date on the Tasks page.</p>
+        <a href="tasks.html">Set exam date →</a>
+      </article>
+    </section>
+
+    <section class="dashboard-grid">
+      <article class="card study-card">
+        <div class="card-heading"><h3> Your Study Plan</h3><a href="study-plan.html">View Full Plan →</a></div>
+        <div class="week-grid">
+          <div><b>Mon</b><p>Math</p><small>2h</small></div><div><b>Tue</b><p>Physics</p><small>1.5h</small></div>
+          <div><b>Wed</b><p>Programming</p><small>2h</small></div><div><b>Thu</b><p>Algorithms</p><small>1.5h</small></div>
+          <div><b>Fri</b><p>English</p><small>1h</small></div><div><b>Sat</b><p>Review</p><small>2h</small></div><div><b>Sun</b><p>Rest</p><small>Free</small></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-heading"><h3> My Tasks</h3><a href="tasks.html">View All →</a></div>
+        <div id="homeTaskPreview"><p>No tasks added yet.</p></div>
+      </article>
+    </section>
+    <footer><h2>Plan. Focus. Achieve.</h2><p>Your academic success is our priority. </p><p> 2026 StudySpace. All rights reserved.</p></footer>
+  </main>
+</div>
+<script src="js/script.js"></script>
+</body>
 </html>
