@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudySpace | Study Plan</title><link rel="stylesheet" href="css/style.css">
+</head>
+<body><div class="layout">
+  <aside class="sidebar">
+    <a class="logo" href="index.html"> StudySpace</a>
+    <nav><a href="index.html"> Home</a><a class="active" href="study-plan.html">Study Plan</a><a href="tasks.html"> My Tasks</a><a href="index.html#pomodoro"> Pomodoro Timer</a><a href="progress.html"> Progress</a><hr><a href="login.html">⇥ Login</a><a href="register.html"> Register</a></nav>
+    <div class="sidebar-bottom"><h3>Study Smart.</h3><p>Achieve More. </p></div>
+  </aside>
+  <main class="main-content">
+    <header class="topbar"><input type="search" placeholder="Search schedule..." aria-label="Search"><div> &nbsp;  Student</div></header>
+    <section class="page-heading"><h1> Study Plan</h1><p>Plan your study schedule and stay on track!</p></section>
+    <section class="card"><h2>My Weekly Schedule</h2>
+      <div class="week-grid">
+        <div><b>Monday</b><p>Mathematics</p><small>10:00–12:00</small></div><div><b>Tuesday</b><p>Physics</p><small>12:00–13:30</small></div>
+        <div><b>Wednesday</b><p>Programming</p><small>14:00–16:00</small></div><div><b>Thursday</b><p>Algorithms</p><small>10:00–11:30</small></div>
+        <div><b>Friday</b><p>English</p><small>12:00–13:00</small></div><div><b>Saturday</b><p>Revision</p><small>10:00–12:00</small></div><div><b>Sunday</b><p>Free Day</p><small>Rest</small></div>
+      </div>
+    </section>
+    <section class="card"><h2> Add Study Session</h2>
+      <form id="studyForm" class="form-layout">
+        <label for="subject">Subject</label><input type="text" id="subject" placeholder="Enter subject" required>
+        <label for="studyDay">Day</label><select id="studyDay" required><option value="">Choose day</option><option>Monday</option><option>Tuesday</option><option>Wednesday</option><option>Thursday</option><option>Friday</option><option>Saturday</option><option>Sunday</option></select>
+        <label for="studyTime">Study Time</label><input type="time" id="studyTime" required>
+        <label for="duration">Duration</label><select id="duration"><option>1 hour</option><option>1.5 hours</option><option>2 hours</option><option>3 hours</option></select>
+        <button type="submit" class="btn">Add Study Session +</button>
+      </form>
+    </section>
+    <section class="card"><h2>My Study Sessions</h2><div id="studyList"><p>No additional sessions yet.</p></div></section>
+    <footer><p> 2026 StudySpace. All rights reserved.</p></footer>
+  </main>
+</div><script src="js/script.js"></script></body></html>
